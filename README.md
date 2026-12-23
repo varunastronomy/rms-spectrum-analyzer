@@ -1,12 +1,18 @@
-<p align="center"><img src="assets/rms-spectrum-analyzer-banner.png" alt="Synthetic RMS Spectrum Analyzer cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="RMS Spectrum Analyzer · Measure power spectra and energy-resolved fractional RMS.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # RMS Spectrum Analyzer
+
+[Synthetic RMS Spectrum Analyzer cover](assets/rms-spectrum-analyzer-banner.png)
 
 ### Energy-resolved X-ray variability with Stingray
 
 [![Quality checks](https://github.com/varunastronomy/rms-spectrum-analyzer/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/rms-spectrum-analyzer/actions/workflows/quality-checks.yml)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Stingray](https://img.shields.io/badge/Timing-Stingray-0891B2)](https://docs.stingray.science/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-177E78?logo=python&logoColor=white)](https://www.python.org/)
+[![Stingray](https://img.shields.io/badge/Timing-Stingray-177E78)](https://docs.stingray.science/)
 
 RMS Spectrum Analyzer measures frequency-integrated fractional variability from FITS event lists across one or more energy bands. It respects GTIs, creates fractional-rms-normalized averaged power spectra, processes observations concurrently, checkpoints progress, and exports compact observation-by-observation RMS tables.
 
